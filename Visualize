@@ -1,0 +1,8 @@
+#!/bin/bash
+
+ cd src
+ g++ -o graph main.cpp
+ ./graph
+ dot -Tpng graph.dot -o graph.png
+ xdg-open graph.png
+ cd ..
